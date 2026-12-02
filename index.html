@@ -203,7 +203,7 @@
           <span id="wijk-real" class="wijk-real">Helmond · Binnenstad</span>
           <h3 id="wijk-name">Speciaal Centrum</h3>
           <p id="wijk-text">Het kloppend hart van de stad. Hier is de burgemeester de enige die altijd z'n eigen saus meeneemt.</p>
-          <div class="wijk-fact"><span>📍</span><span id="wijk-fact">Bekend om: het Curryplein en het Stadhuis van de Snack.</span></div>
+          <div class="wijk-fact"><span>📍</span><span id="wijk-fact">Bekend om: het Curryplein en het Huis voor de Frikandellen.</span></div>
           <div class="wijk-picker"><label for="wijk-select">Of kies zelf een wijk</label><select id="wijk-select"><option value="binnenstad">Speciaal Centrum</option></select></div>
           <p class="map-disclaimer">Alle verhalen en wijknamen zijn verzonnen. De ligging is schematisch gebaseerd op Helmond; de kaart is niet bedoeld om te navigeren.</p>
         </aside>
@@ -218,7 +218,7 @@
           <p class="section-intro">Van een fluisterstille snackbar tot een kasteel van knapperige korsten: in Frikandellenstad is geen straat normaal. <strong>Kies een plek en ontdek de bijbehorende wijk op de stadskaart.</strong></p>
         </div>
         <div class="guide-grid">
-          <article class="guide-card"><span class="guide-icon" aria-hidden="true">🏛️</span><span class="guide-district">Speciaal Centrum</span><h3>Het Stadhuis van de Snack</h3><p>Hier vergadert burgemeester Frik. Elk raadsvoorstel gaat eerst door de sauscommissie. De notulen? Die zijn meestal goed doorbakken.</p><a class="guide-link" href="#de-stad" data-goto-wijk="binnenstad">Zoek deze plek op de kaart ↗</a></article>
+          <article class="guide-card"><span class="guide-icon" aria-hidden="true">🏛️</span><span class="guide-district">Speciaal Centrum</span><h3>Huis voor de Frikandellen</h3><p>Hier vergadert burgemeester Frik. Elk raadsvoorstel gaat eerst door de sauscommissie. De notulen? Die zijn meestal goed doorbakken.</p><a class="guide-link" href="#de-stad" data-goto-wijk="binnenstad">Zoek deze plek op de kaart ↗</a></article>
           <article class="guide-card"><span class="guide-icon" aria-hidden="true">🤫</span><span class="guide-district">Snackhout</span><h3>Snackbar van de Stilte</h3><p>De enige snackbar waar je niet mag smakken. Bestellen doe je fluisterend, maar de smaak spreekt voor zich.</p><a class="guide-link" href="#de-stad" data-goto-wijk="stiphout">Zoek deze plek op de kaart ↗</a></article>
           <article class="guide-card"><span class="guide-icon" aria-hidden="true">🧅</span><span class="guide-district">Uitjes-Noord</span><h3>Het Ui-tkijkpunt</h3><p>Het uitzicht is om te huilen. Volgens de gids ligt de hele stad aan je voeten, maar bezoekers zien vooral héél veel laagjes.</p><a class="guide-link" href="#de-stad" data-goto-wijk="noord">Zoek deze plek op de kaart ↗</a></article>
           <article class="guide-card"><span class="guide-icon" aria-hidden="true">🏰</span><span class="guide-district">Speciaal Centrum</span><h3>Kasteel van Wesselfriet</h3><p>Midden in het centrum staat het beroemde kasteel. De slotgracht is gevuld met fantasie en de ophaalbrug gaat alleen open voor wie beleefd ‘speciaal, alstublieft’ zegt.</p><a class="guide-link" href="#de-stad" data-goto-wijk="binnenstad">Zoek deze plek op de kaart ↗</a></article>
@@ -611,7 +611,7 @@
 /* Frikandellenstad.nl — alle interactie werkt lokaal, zonder backend. */
 'use strict';
 const wijken = [
-  {id:'binnenstad', real:'Binnenstad', name:'Speciaal Centrum', emoji:'👑', text:'Het kloppend hart van Frikandellenstad. Hier zetelt burgemeester Frik en staat het beroemde Kasteel van Wesselfriet, waar zelfs de ophaalbrug met extra saus wordt bediend.', fact:'Het Curryplein, het Stadhuis van de Snack en Kasteel van Wesselfriet.'},
+  {id:'binnenstad', real:'Binnenstad', name:'Speciaal Centrum', emoji:'👑', text:'Het kloppend hart van Frikandellenstad. Hier zetelt burgemeester Frik en staat het beroemde Kasteel van Wesselfriet, waar zelfs de ophaalbrug met extra saus wordt bediend.', fact:'Het Curryplein, het Huis voor de Frikandellen en Kasteel van Wesselfriet.'},
   {id:'stiphout', real:'Stiphout', name:'Snackhout', emoji:'🌳', text:'Groen, gezellig en een tikkeltje eigenwijs. De bewoners hebben besloten dat elk bankje officieel een snackpauzeplek is.', fact:'De beroemde Snackbar van de Stilte.'},
   {id:'warande', real:'Warande', name:'Sauswarande', emoji:'🌸', text:'De sjiekste wijk van de stad. Hier wordt de mayonaise niet geserveerd maar met een klein lepeltje gepresenteerd.', fact:'De jaarlijkse grote Sausproeverij.'},
   {id:'noord', real:'Helmond-Noord', name:'Uitjes-Noord', emoji:'🧅', text:'De wijk met de meeste laagjes. Hier weten ze dat je soms even moet huilen om te kunnen lachen.', fact:'Het wereldberoemde Ui-tkijkpunt.'},
